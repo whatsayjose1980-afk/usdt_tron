@@ -1,0 +1,15 @@
+{
+  "name": "allbridge-tron-usdt-tool",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bridge:dry-run": "node bridge-tron-usdt.mjs",
+    "bridge:execute": "node bridge-tron-usdt.mjs --execute"
+  },
+  "dependencies": {
+    "@allbridge/bridge-core-sdk": "^3.31.0",
+    "dotenv": "^17.4.2",
+    "tronweb": "^6.3.0"
+  }
+}
