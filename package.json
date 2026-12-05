@@ -8,8 +8,8 @@
     "bridge:execute": "node bridge-tron-usdt.mjs --execute"
   },
   "dependencies": {
-    "@allbridge/bridge-core-sdk": "^3.31.0",
+    "@allbridge/bridge-core-sdk": "^3.32.0",
     "dotenv": "^17.4.2",
-    "tronweb": "^6.3.0"
+    "tronweb": "^6.4.0"
   }
 }
